@@ -28,7 +28,7 @@ class Dog :public Animal
 public:
 	void speak()
 	{
-		cout << "小狗在说话：汪汪汪" << endl;
+		cout << "小狗在说话" << endl;
 	}
 };
 
